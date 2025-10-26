@@ -1,0 +1,54 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8"></meta>
+    <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"></meta>
+    <meta content="#007bff" name="theme-color"></meta>
+    <title>AI Academic Mentor</title>
+
+    <style>
+      html, body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        width: 100%;
+        overflow: hidden;
+        background: #f5f7fa;
+        font-family: 'Segoe UI', sans-serif;
+      }
+
+      iframe {
+        border: none;
+        width: 100%;
+        height: 100%;
+      }
+
+      /* Optional splash while loading */
+      #loader {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: #007bff;
+        color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 18px;
+        animation: fadeOut 0.8s ease-out forwards;
+        animation-delay: 2s;
+      }
+      @keyframes fadeOut {
+        to { opacity: 0; visibility: hidden; }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="loader">Loading AI Academic Mentor…</div>
+
+    <!-- 🔹 Replace this with your deployed Apps Script URL -->
+    <iframe allowfullscreen="" src="https://script.google.com/macros/s/AKfycbx8Bz7VM0R7ckAdM4Zz4UKO3Ikil0rIU5JxUw6r0IN1_52W5KJCCO1hRHaZrYPxIsc3/exec">
+    </iframe>
+  </body>
+</html>
